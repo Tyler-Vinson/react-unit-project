@@ -183,6 +183,10 @@ main.pre-mall-page {
   padding: 0;
 }
 
+main.witch-bg .pre-mall-video-row {
+  justify-content: start;
+}
+
 @media (max-width: 900px) {
   .pre-mall-video-row {
     grid-template-columns: 1fr;
