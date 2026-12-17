@@ -173,25 +173,14 @@ main.pre-mall-page {
 
 .pre-mall-video-row {
   display: grid;
-  grid-template-columns: minmax(0, 32rem) auto;
-  justify-content: center;
-  gap: 1.75rem;
+  grid-template-columns: minmax(0, 32rem) minmax(0, 1fr);
+  justify-content: start;
+  gap: 1.75rem 0;
   align-items: center;
 }
 
 .pre-mall-video-row .pre-mall-next {
   padding: 0;
-}
-
-main.witch-bg .pre-mall-video-row {
-  justify-content: start;
-}
-
-@media (min-width: 901px) {
-  main.witch-bg .pre-mall-video-row {
-    grid-template-columns: minmax(0, 32rem) minmax(0, 1fr);
-    column-gap: 0;
-  }
 }
 
 @media (max-width: 900px) {
