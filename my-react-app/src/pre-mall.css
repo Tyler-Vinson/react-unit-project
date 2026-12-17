@@ -173,7 +173,7 @@ main.pre-mall-page {
 
 .pre-mall-video-row {
   display: grid;
-  grid-template-columns: minmax(0, 32rem) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 40rem) minmax(0, 1fr);
   justify-content: start;
   gap: 1.75rem 0;
   align-items: center;
